@@ -74,3 +74,15 @@
 .button-download:active {
   background-color: #bd5500;
 }
+
+.button-maven,
+.button-maven:link,
+.button-maven:visited {
+  background-color: #3d3d58;
+  color: white;
+}
+
+.button-maven:hover,
+.button-maven:active {
+  background-color: #1b1b3a;
+}
