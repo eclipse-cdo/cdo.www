@@ -40,15 +40,13 @@ additionalAside = `
         </div>
       </ul>
     </aside>
-  </div>
-  <div class="col-md-6">
     <aside>
       <ul class="ul-left-nav">
         <div style="padding-top: 1.5em; padding-left: 1.5em;">
           <div class="sideitem">
             <p align="center">
               <h4>CDO 4.36</h4>
-              <h5>Safer Transactions, Faster Persistence, Stronger Foundations</h5>
+              <h5>Safer Transactions,<br>Faster Persistence,<br>Stronger Foundations</h5>
               <a target="_out" href="https://thegordian.blogspot.com/2026/09/cdo-436-safer-transactions-faster.html">
                 <img src="https://blogger.googleusercontent.com/img/a/AVvXsEg4Xlq0zvtvsj5MQv0ulPXIXSTD1zeth_0o1zDJjkyhBcn35br-V9NXKqs9niXHJDYjbi1FbiNyvNmaR0WMldGJLVWDoG3GK-nnKnralfWngLSxtphg3iBsRlkAzX4cfZWguEHmjCDGmrswCJkeoVlBKsBSfflUQKf82L8HhyczLqC1bM3-KMb6Cx_YTaU=w400-h221" width="160" />
               </a>
@@ -57,8 +55,6 @@ additionalAside = `
         </div>
       </ul>
     </aside>
-  </div>
-  <div class="col-md-6">
     <aside>
       <ul class="ul-left-nav">
         <div style="padding-top: 1.5em; padding-left: 1.5em;">
