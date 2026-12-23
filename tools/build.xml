@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="cdo.www" default="update-blog-posts" basedir="..">
+
+  <target name="update-blog-posts" description="Refresh the latest CDO articles and their local thumbnails">
+    <java sourcefile="${basedir}/tools/UpdateBlogPosts.java" fork="true" failonerror="true" dir="${basedir}">
+      <arg file="${basedir}/blog-posts"/>
+    </java>
+  </target>
+
+</project>
